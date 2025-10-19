@@ -3,8 +3,17 @@
   "version": "1.0.0",
   "description": "",
   "main": "main.js",
-  "scripts": {},
+  "scripts": {
+    "start": "nodemon main.js -i ./flights-1m.json -h localhost -p 3000"
+  },
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "commander": "^9.0.0",
+    "fast-xml-parser": "^4.2.5"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.20"
+  }
 }
