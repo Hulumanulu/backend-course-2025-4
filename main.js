@@ -13,7 +13,7 @@ program
 
 const options = program.opts();
 
-// Перевірка наявності файлу
+
 if (!fs.existsSync(options.input)) {
   console.error('Cannot find input file');
   process.exit(1);
@@ -25,7 +25,7 @@ const server = http.createServer(async (req, res) => {
     const showDate = url.searchParams.get('date') === 'true';
     const airtimeMin = url.searchParams.get('airtime_min');
     
-    // Читаємо JSON файл
+    
     const data = await fs.promises.readFile(options.input, 'utf8');
     const flights = JSON.parse(data);
     

@@ -4,7 +4,7 @@
   "description": "",
   "main": "main.js",
   "scripts": {
-    "start": "nodemon main.js -i ./flights-1m.json -h localhost -p 3000"
+    "start": "nodemon main.js -- -i ./flights-1m.json -h localhost -p 3000"
   },
   "keywords": [],
   "author": "",
